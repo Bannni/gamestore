@@ -13,7 +13,7 @@ class AdminUserSeeder extends Seeder
     {
         DB::table('users')->insert([
             'name' => 'Admin GameStore',
-            'email' => 'admin@gamestore.com',
+            'email' => 'banistore@gamestore.com',
             'password' => Hash::make('password123'),
             'is_admin' => true,
             'created_at' => now(),

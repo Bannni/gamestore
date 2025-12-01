@@ -3,23 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GameStore - @yield('title', 'Toko Game Online')</title>
+    <title>banistore - @yield('title', 'Toko Game Online')</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
         :root {
-            --primary-color: #6f42c1;
-            --primary-dark: #5a32a3;
+            --bg-dark: #0b1220;
+            --panel: rgba(20,30,38,0.85);
+            --accent: #66c0f4;
+            --accent-dark: #1b6fa8;
+            --muted: #98a6b3;
         }
         
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f8f9fa;
+            background: linear-gradient(180deg,#07101a 0%, #0b1220 80%);
+            color: #cfe8ff;
         }
         
         .navbar-brand {
             font-weight: 700;
-            color: var(--primary-color) !important;
+            color: var(--accent) !important;
         }
         
         .game-card {
@@ -35,22 +39,31 @@
         }
         
         .btn-primary {
-            background-color: var(--primary-color);
-            border-color: var(--primary-color);
+            background-color: var(--accent);
+            border-color: var(--accent);
         }
         
         .btn-primary:hover {
-            background-color: var(--primary-dark);
-            border-color: var(--primary-dark);
+            background-color: var(--accent-dark);
+            border-color: var(--accent-dark);
         }
+
+        /* steam navbar */
+        .navbar-steam {
+            background: linear-gradient(90deg,#07101a 0%, #0b1220 60%);
+            border-bottom: 1px solid rgba(255,255,255,0.03);
+        }
+        .navbar-steam .nav-link, .navbar-steam .navbar-brand { color: var(--accent) !important; }
+        .navbar-steam .btn-outline-primary { color:#cfe8ff; border-color: rgba(255,255,255,0.06); }
+        .navbar-steam .btn-outline-danger { color:#ffb6b6; }
     </style>
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-steam navbar-dark shadow-sm">
         <div class="container">
             <a class="navbar-brand" href="/">
-                <i class="fas fa-gamepad"></i> GameStore
+                <i class="fas fa-gamepad"></i> banistore
             </a>
             
             <div class="navbar-nav ms-auto">
@@ -86,7 +99,7 @@
     <!-- Footer -->
     <footer class="bg-dark text-white py-4 mt-5">
         <div class="container text-center">
-            <p>&copy; 2024 GameStore. All rights reserved.</p>
+            <p>banistore</p>
         </div>
     </footer>
 

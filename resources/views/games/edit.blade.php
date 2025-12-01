@@ -7,14 +7,14 @@
     <div class="row justify-content-center">
         <div class="col-lg-8">
             <div class="text-center mb-5">
-                <h1 class="display-6 fw-bold text-primary">
+                <h1 class="display-6 fw-bold" style="color:var(--accent)">
                     <i class="fas fa-edit me-2"></i>Edit Game
                 </h1>
                 <p class="text-muted">Update informasi game</p>
             </div>
 
-            <div class="card shadow-lg border-0">
-                <div class="card-header bg-warning text-white py-3">
+            <div class="card shadow-lg border-0" style="background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border:1px solid rgba(255,255,255,0.04); color:#eaf6ff;">
+                <div class="card-header py-3" style="background:linear-gradient(90deg,var(--accent), var(--accent-dark)); color:#051423;">
                     <h5 class="mb-0">
                         <i class="fas fa-gamepad me-2"></i>Edit Informasi Game
                     </h5>
@@ -121,10 +121,10 @@
                         </div>
 
                         <div class="d-flex justify-content-between align-items-center pt-3 border-top">
-    <a href="{{ route('store') }}" class="btn btn-outline-secondary">
+    <a href="{{ route('store') }}" class="btn btn-outline-light" style="border-color: rgba(255,255,255,0.06);">
         <i class="fas fa-arrow-left me-2"></i>Kembali ke Beranda
     </a>
-    <button type="submit" class="btn btn-warning btn-lg px-4">
+    <button type="submit" class="btn" style="background:var(--accent); color:#051423; font-weight:700;" >
         <i class="fas fa-save me-2"></i>Update Game
     </button>
 </div>

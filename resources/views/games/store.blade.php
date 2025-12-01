@@ -1,13 +1,13 @@
 @extends('layouts.app')
 
-@section('title', 'Game Store')
+@section('title', 'banistore')
 
 @section('content')
 <div class="container py-4">
     <!-- Header -->
     <div class="text-center mb-5">
-        <h1 class="display-5 fw-bold text-primary">🎮 GameStore</h1>
-        <p class="lead text-muted">Temukan game terbaik untuk semua platform</p>
+        <h1 class="display-5 fw-bold" style="color:var(--accent)">🎮 banistore</h1>
+        <p class="lead" style="color:var(--muted)">Temukan game terbaik untuk semua platform</p>
     </div>
 
     @if(session('success'))
@@ -38,8 +38,8 @@
                     
                     <div class="card-body d-flex flex-column">
                         <!-- Game Title & Genre -->
-                        <h5 class="card-title fw-bold text-dark mb-2">{{ Str::limit($game->title, 30) }}</h5>
-                        <span class="badge bg-primary mb-2 align-self-start">{{ $game->genre }}</span>
+                        <h5 class="card-title fw-bold mb-2" style="color:#000">{{ Str::limit($game->title, 30) }}</h5>
+                        <span class="badge badge-accent mb-2 align-self-start">{{ $game->genre }}</span>
                         
                         <!-- Description -->
                         <p class="card-text text-muted small flex-grow-1 mb-3">
@@ -49,7 +49,7 @@
                         <!-- Price & Developer -->
                         <div class="mt-auto">
                             <div class="d-flex justify-content-between align-items-center mb-2">
-                                <span class="h5 text-success fw-bold mb-0">Rp {{ number_format($game->price) }}</span>
+                                <span class="h5 fw-bold mb-0" style="color:var(--accent)">Rp {{ number_format($game->price) }}</span>
                                 <span class="badge bg-info">
                                     <i class="fas fa-code me-1"></i>
                                     {{ Str::limit($game->developer, 15) }}
@@ -60,7 +60,7 @@
                     
                     <!-- View Details Button -->
                     <div class="card-footer bg-transparent border-0 pt-0">
-                        <a href="{{ route('games.show', $game) }}" class="btn btn-outline-primary w-100">
+                        <a href="{{ route('games.show', $game) }}" class="btn btn-outline-light w-100" style="border-color: rgba(255,255,255,0.06);">
                             <i class="fas fa-eye me-2"></i>Lihat Detail
                         </a>
                     </div>

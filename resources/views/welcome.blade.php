@@ -3,15 +3,15 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Game Store</title>
+    <title>banistore</title>
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body class="antialiased bg-gray-100">
+<body class="antialiased" style="background: linear-gradient(180deg,#07101a 0%, #0b1220 80%); color: #cfe8ff;">
 
-    <nav class="bg-white shadow">
+    <nav class="bg-transparent">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <h1 class="text-2xl font-bold text-indigo-600">GameStore</h1>
+            <h1 class="text-2xl font-bold" style="color: #66c0f4;">banistore</h1>
 
             <div class="flex gap-4">
                 @if(Route::has('login'))
@@ -22,12 +22,12 @@
                         </a>
                     @else
                         <a href="{{ route('login') }}"
-                           class="text-indigo-600 hover:underline">
+                           class="text-slate-200 hover:underline">
                            Login
                         </a>
 
                         <a href="{{ route('register') }}"
-                           class="text-indigo-600 hover:underline">
+                           class="text-slate-200 hover:underline">
                            Register
                         </a>
                     @endauth
@@ -37,15 +37,15 @@
     </nav>
 
     <section class="text-center mt-20">
-        <h2 class="text-4xl font-bold text-gray-800">
-            Selamat Datang di GameStore 🎮
+        <h2 class="text-4xl font-bold" style="color:#e6f5ff;">
+            Selamat Datang di banistore 🎮
         </h2>
-        <p class="mt-4 text-gray-600 text-lg">
+        <p class="mt-4 text-slate-300 text-lg">
             Jelajahi koleksi game terbaik dan kelola gamemu dengan mudah.
         </p>
 
         <a href="/dashboard"
-           class="inline-block mt-8 px-6 py-3 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700">
+           class="inline-block mt-8 px-6 py-3" style="background:linear-gradient(90deg,#66c0f4,#1b6fa8); color:#051423; font-weight:700; border-radius:10px;">
             Masuk ke Dashboard
         </a>
     </section>

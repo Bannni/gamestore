@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manage Games - GameStore</title>
+    <title>Manage Games - banistore</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-steam navbar-dark shadow-sm" style="background:linear-gradient(90deg,#07101a,#0b1220); border-bottom:1px solid rgba(255,255,255,0.03);">
         <div class="container">
             <a class="navbar-brand" href="/">
-                <i class="fas fa-gamepad"></i> GameStore
+                <i class="fas fa-gamepad"></i> banistore
             </a>
             <div class="navbar-nav ms-auto">
                 <a href="{{ route('dashboard') }}" class="btn btn-outline-primary me-2">Dashboard</a>
-                <a href="{{ route('games.create') }}" class="btn btn-primary me-2">Tambah Game</a>
+                <a href="{{ route('games.create') }}" class="btn" style="background:var(--accent); color:#051423; border-color:var(--accent); margin-right:8px">Tambah Game</a>
                 <a href="{{ route('store') }}" class="btn btn-outline-secondary me-2">View Store</a>
                 <form action="{{ route('logout') }}" method="POST" class="d-inline">
                     @csrf
@@ -27,7 +27,7 @@
 
     <div class="container py-4">
         <div class="d-flex justify-content-between align-items-center mb-4">
-            <h4><i class="fas fa-gamepad"></i> Daftar Game</h4>
+            <h4 style="color:var(--accent)"><i class="fas fa-gamepad"></i> Daftar Game</h4>
             <a href="{{ route('games.create') }}" class="btn btn-primary">
                 <i class="fas fa-plus"></i> Tambah Game
             </a>
@@ -65,7 +65,7 @@
                                                          style="width: 40px; height: 40px; object-fit: cover;">
                                                 @endif
                                                 <div>
-                                                    <strong>{{ $game->title }}</strong>
+                                                    <strong class="text-gray-100">{{ $game->title }}</strong>
                                                 </div>
                                             </div>
                                         </td>
@@ -101,7 +101,7 @@
         @else
             <div class="text-center py-5">
                 <i class="fas fa-gamepad fa-3x text-muted mb-3"></i>
-                <h5 class="text-muted">Belum ada game</h5>
+                <h5 style="color:#eaf6ff">Belum ada game</h5>
                 <p class="text-muted">Mulai dengan menambah game pertama Anda</p>
                 <a href="{{ route('games.create') }}" class="btn btn-primary">
                     <i class="fas fa-plus"></i> Tambah Game Pertama
